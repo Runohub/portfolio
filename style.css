@@ -1,19 +1,50 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url('2006872.jpg');
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+}
+
 nav {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 40px;
+  background-color: rgba(0, 0, 0, 0.6); 
+  border-bottom: 2px solid white;
+}
+
+nav h3 {
+  font-size: 1.8rem;
+  font-weight: bold;
 }
 
 ul {
-    list-style: none;
-    display: flex;
-    gap: 25px;
-    margin: 0;
-    padding: 0;   
+  list-style: none;
+  display: flex;
+  gap: 30px;
 }
 
 li a {
-    text-decoration: none;
-    color: black;
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+li a:hover {
+  color: #00ffff; 
+}
+
+section {
+  padding: 40px;
+  background-color: rgba(0, 0, 0, 0.5); 
+  border-radius: 10px;
+  margin: 20px;
 }
